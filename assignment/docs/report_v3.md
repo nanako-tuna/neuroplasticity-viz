@@ -280,8 +280,8 @@ The model rheobase at ×1 (95 pA) lies midway between the last silent step (90 p
 - **Main conclusion:** in our models, the lower leak of I cells does not by itself reproduce their steeper f-I curve. In the HH-type model the gain is set mainly by K conductances, so the E/I difference more likely involves K-channel properties. This is a model-based hypothesis: the simulations perturb one fitted cell per group and do not show activity-dependent plasticity in the recorded cells.
 
 - **Hypothesis:** 
-We have investigated current leak related to K2P two-pore domain potassium channel. Considering the result that the firing rate of L cell more increased rapidly when current was increased compared with E cell, we assume that the more relative channel which can explain it are Kv channels or Kir channels among them since those are associated with timing of firing. There are N-type inactivation and C-type inactivation, which is slower than N-type inactivation(Bett et al., 2011).
-Therefore, one of the most possible hypotheses is this: L cell has more N-type inactivation rather than C-type so rapid inactivation after activation can happen while E cell has mainly C-type inactivation.
+We have investigated current leak related to K2P two-pore domain potassium channel. Considering the result that the firing rate of I cell more increased rapidly when current was increased compared with E cell, we assume that the more relative channel which can explain it are Kv channels or Kir channels among them since those are associated with timing of firing. There are N-type inactivation and C-type inactivation, which is slower than N-type inactivation(Bett et al., 2011).
+Therefore, one of the most possible hypotheses is this: I cell has more N-type inactivation rather than C-type so rapid inactivation after activation can happen while E cell has mainly C-type inactivation.
 
 -**Contribution and reflection of each of us:**
 Nanako Ono: Hypothesis, which can explain the result
